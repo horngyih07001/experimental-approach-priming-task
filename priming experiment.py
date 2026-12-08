@@ -137,7 +137,7 @@ for index, row in real_words_df.iterrows():                    #iterates over ea
 pseudowords_df = p.read_csv("stimuli_pseudowords.csv")
 for index, row in pseudowords_df.iterrows():                    #iterates over each row of the data frame
 
-    #RELATED PRIME TRIALS
+    #Building trials for pseudowords
     trial = None
     trial = xpy.design.Trial()
     trial.set_factor("Condition", 'Pseudoword')                 #sets the factor related to this trial (condition, prime and target)
