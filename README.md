@@ -11,7 +11,7 @@ To run properly, *priming experiment.py* reads *config.py*, *stimuli_training.cs
 
 *config.py* : the parameters of the program (e.g. texts, colors, duration...)
 
-*stimuli_pseuwords.csv* : 15 stimuli used in the training phase.
+*stimuli_pseudowords.csv* : 15 stimuli used in the training phase.
 
 *stimuli_pseuwords.csv* : 90 stimuli (pseudoword prime + pseudo target).
 	
