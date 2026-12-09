@@ -3,7 +3,7 @@
 BACKGROUND_COLOR = (0, 0, 0) #black
 TEXT_COLOR = (255, 255, 255) #white
 
-TEXT_FONT = "Comic Sans MS"  #Courier
+TEXT_FONT = "Courier"  #Courier
 TEXT_SIZE = 26
 
 INTRO_HEADING = "Welcome to our Priming Experiment !"
