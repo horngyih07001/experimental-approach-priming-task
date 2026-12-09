@@ -19,6 +19,8 @@ To run properly, *priming experiment.py* reads *config.py*, *stimuli_training.cs
 
 *data* : data from running the program on us.
 
+*Priming.pptx* : PowerPoint presentation
+
 
 Work inspired by Andrews and Lo, 2013
 
@@ -26,8 +28,12 @@ Andrews, S., & Lo, S. (2013). Is morphological priming stronger for transparent 
 
 
 **Compatible versions :**
+
 python : 3.13.15
+
 pandas : 3.0.6
+
 expyriment : 1.0.1
+
 
 Project by Hongyi Zhang, María Fernanda Baca Martínez and Théo Cathesson.
