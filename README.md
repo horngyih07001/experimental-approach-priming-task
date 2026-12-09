@@ -21,6 +21,7 @@ To run properly, *priming experiment.py* reads *config.py*, *stimuli_training.cs
 
 
 Work inspired by Andrews and Lo, 2013
+
 Andrews, S., & Lo, S. (2013). Is morphological priming stronger for transparent than opaque words ? It depends on individual differences in spelling and vocabulary. Journal Of Memory And Language, 68(3), 279‑296. https://doi.org/10.1016/j.jml.2012.12.001
 
 
@@ -28,3 +29,5 @@ Andrews, S., & Lo, S. (2013). Is morphological priming stronger for transparent 
 python : 3.13.15
 pandas : 3.0.6
 expyriment : 1.0.1
+
+Project by Hongyi Zhang, María Fernanda Baca Martínez and Théo Cathesson.
