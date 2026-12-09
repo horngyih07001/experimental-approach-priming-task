@@ -137,7 +137,6 @@ for index, row in real_words_df.iterrows():                    #iterates over ea
 pseudowords_df = p.read_csv("stimuli_pseudowords.csv")
 for index, row in pseudowords_df.iterrows():                    #iterates over each row of the data frame
 
-    #Building trials for pseudowords
     trial = None
     trial = xpy.design.Trial()
     trial.set_factor("Condition", 'Pseudoword')                 #sets the factor related to this trial (condition, prime and target)
@@ -190,13 +189,13 @@ screen_TRAINPHASE.present()
 PrimingEXP.keyboard.wait(keys=[xpy.misc.constants.K_SPACE])
 
 for trial in PrimingEXP.blocks[0].trials:              #iterates over each training trial
-    trial.stimuli[0].present()
+    trial.stimuli[0].present()                         #Fixation cross
     PrimingEXP.clock.wait(DURATION_FIXCROSS)
-    trial.stimuli[1].present()
+    trial.stimuli[1].present()                         #Mask (########)
     PrimingEXP.clock.wait(DURATION_MASK)
-    trial.stimuli[2].present()
-    PrimingEXP.clock.wait(DURATION_PRIME)
-    trial.stimuli[3].present()
+    trial.stimuli[2].present()                         #Prime
+    PrimingEXP.clock.wait(DURATION_PRIME) 
+    trial.stimuli[3].present()                         #Target
     key, response_time_ms = PrimingEXP.keyboard.wait(keys=[xpy.misc.constants.K_LEFT, xpy.misc.constants.K_RIGHT])
 
 
@@ -204,15 +203,16 @@ for trial in PrimingEXP.blocks[0].trials:              #iterates over each train
 #EXPERIMENTAL PHASE
 screen_EXPPHASE.present()
 PrimingEXP.keyboard.wait(keys=[xpy.misc.constants.K_SPACE])
+
 for trial in PrimingEXP.blocks[1].trials:              #iterates over each experimental trial
 
-    trial.stimuli[0].present()
+    trial.stimuli[0].present()                         #Fixation cross
     PrimingEXP.clock.wait(DURATION_FIXCROSS)
-    trial.stimuli[1].present()
+    trial.stimuli[1].present()                         #Mask (########)
     PrimingEXP.clock.wait(DURATION_MASK)
-    trial.stimuli[2].present()
+    trial.stimuli[2].present()                         #Prime
     PrimingEXP.clock.wait(DURATION_PRIME)
-    trial.stimuli[3].present()
+    trial.stimuli[3].present()                         #Target
     key, response_time_ms = PrimingEXP.keyboard.wait(keys=[xpy.misc.constants.K_LEFT, xpy.misc.constants.K_RIGHT])
 
     correctness = 0
